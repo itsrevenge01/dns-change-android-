@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">Pulso DNS</string>
+    <string name="widget_compact_label">Pulso DNS · Compacto</string>
+    <string name="widget_compact_description">Interruptor rápido 2×1 para activar o desactivar DNS privado con un toque.</string>
+    <string name="widget_dashboard_label">Pulso DNS · Panel</string>
+    <string name="widget_dashboard_description">Panel 4×2 con estado DNS, modo rápido (Off / Auto / Privado) y proveedor activo.</string>
+    <string name="tile_label">DNS Privado</string>
+
+    <!-- Navigation -->
+    <string name="nav_control">Control</string>
+    <string name="nav_providers">DNS</string>
+    <string name="nav_widgets">Widgets</string>
+
+    <!-- Status -->
+    <string name="status_on_private">Protegido</string>
+    <string name="status_on_auto">Automático</string>
+    <string name="status_off">Desactivado</string>
+    <string name="status_private_short">Privado</string>
+    <string name="status_auto_short">Auto</string>
+    <string name="status_off_short">Off</string>
+    <string name="tap_to_enable">Toca para activar</string>
+    <string name="tap_to_disable">Toca para desactivar</string>
+    <string name="tap_to_cycle">Toca para cambiar modo</string>
+    <string name="checking">Midiendo…</string>
+
+    <!-- Network Telemetry -->
+    <string name="network_telemetry_title">Estado de red en vivo</string>
+    <string name="network_wifi">Wi-Fi</string>
+    <string name="network_cellular">Datos móviles</string>
+    <string name="network_ethernet">Ethernet</string>
+    <string name="network_vpn">VPN</string>
+    <string name="network_offline">Sin conexión</string>
+    <string name="label_system_mode">Modo del sistema</string>
+    <string name="label_active_host">Servidor activo</string>
+    <string name="label_dns_ips">Servidores IP</string>
+    <string name="label_latency">Latencia DoT</string>
+    <string name="label_none">Ninguno</string>
+    <string name="label_default">Predeterminado del sistema</string>
+    <string name="action_test_latency">Probar latencia</string>
+    <string name="action_open_settings">Ajustes de DNS</string>
+    <string name="action_refresh">Actualizar</string>
+
+    <!-- Permission banner -->
+    <string name="perm_direct_active">Control directo de 1 toque activo</string>
+    <string name="perm_direct_active_desc">Los widgets y el botón principal cambian el DNS privado del sistema al instante.</string>
+    <string name="perm_manual_title">Modo rápido guiado</string>
+    <string name="perm_manual_desc">Android bloquea cambios directos sin permiso especial. Toca para copiar el servidor y abrir Ajustes, o activa el modo 1 toque por ADB.</string>
+    <string name="action_setup_direct">Configurar 1 toque</string>
+    <string name="action_copy_command">Copiar comando</string>
+    <string name="action_copy_host">Copiar servidor</string>
+
+    <!-- History -->
+    <string name="history_title">Actividad reciente</string>
+    <string name="history_clear">Limpiar</string>
+    <string name="history_empty">Aún no hay cambios registrados. Pulsa el interruptor para empezar.</string>
+
+    <!-- Providers -->
+    <string name="providers_title">Proveedores DNS</string>
+    <string name="providers_subtitle">Elige tu servidor DNS-over-TLS predeterminado para la app y los widgets.</string>
+    <string name="action_test_all">Probar todos</string>
+    <string name="action_add_custom">Añadir DNS</string>
+    <string name="dialog_add_dns_title">Nuevo DNS personalizado</string>
+    <string name="dialog_edit_dns_title">Editar DNS personalizado</string>
+    <string name="field_dns_name">Nombre</string>
+    <string name="field_dns_host">Hostname DoT (sin https://)</string>
+    <string name="field_dns_desc">Nota o propósito (opcional)</string>
+    <string name="error_dns_name">Ingresa un nombre corto.</string>
+    <string name="error_dns_host">Ingresa un hostname válido (ej. dns.example.com).</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="badge_active">Activo</string>
+    <string name="badge_custom">Propio</string>
+
+    <!-- Widgets Studio -->
+    <string name="widgets_title">Estudio de widgets</string>
+    <string name="widgets_subtitle">Previsualiza, personaliza y fija widgets de control en tu pantalla de inicio.</string>
+    <string name="widget_style_title">Estilo visual del widget</string>
+    <string name="widget_style_obsidian">Obsidiana</string>
+    <string name="widget_style_emerald">Esmeralda</string>
+    <string name="widget_style_light">Claro</string>
+    <string name="widget_style_glass">Cristal</string>
+    <string name="action_pin_widget">Fijar en inicio</string>
+    <string name="tile_card_title">Acceso rápido en cortina</string>
+    <string name="tile_card_desc">Añade el mosaico «DNS Privado» en el panel de ajustes rápidos de Android para alternar el DNS desde cualquier app.</string>
+    <string name="pin_not_supported">Tu launcher no admite fijado automático. Mantén pulsada la pantalla de inicio y añade «Pulso DNS» desde Widgets.</string>
+    <string name="pin_requested">Solicitud enviada. Confirma en la pantalla de inicio para colocar el widget.</string>
+
+    <!-- Feedback -->
+    <string name="msg_host_copied">Hostname copiado: %1$s</string>
+    <string name="msg_cmd_copied">Comando ADB copiado al portapapeles</string>
+    <string name="msg_switched_private">DNS privado activado: %1$s</string>
+    <string name="msg_switched_auto">DNS en modo automático</string>
+    <string name="msg_switched_off">DNS privado desactivado</string>
+    <string name="msg_open_settings_hint">Copiado %1$s · Pega en Red e internet &gt; DNS privado</string>
+    <string name="msg_settings_error">No se pudo abrir Ajustes de red automáticamente.</string>
+    <string name="msg_widget_style_applied">Estilo aplicado a todos los widgets</string>
+    <string name="msg_provider_selected">Proveedor activo: %1$s</string>
+    <string name="msg_provider_deleted">Proveedor eliminado</string>
+    <string name="msg_latency_failed">Sin respuesta en puerto 853</string>
+    <string name="msg_permission_granted">¡Permiso detectado! El control de 1 toque está listo.</string>
+    <string name="msg_permission_still_missing">El permiso aún no está concedido.</string>
+    <string name="action_verify_permission">Verificar permiso</string>
+    <string name="dialog_adb_title">Activar cambio de 1 toque</string>
+    <string name="dialog_adb_body">Para cambiar el DNS privado directamente desde el widget sin abrir Ajustes, concede una sola vez el permiso WRITE_SECURE_SETTINGS mediante ADB o Shizuku:</string>
+    <string name="dialog_adb_note">No requiere root y persiste tras reiniciar. Si prefieres no usarlo, el botón sigue abriendo Ajustes con tu DNS ya copiado.</string>
+    <string name="dialog_close">Cerrar</string>
+    <string name="preview_interactive_hint">Toca la vista previa para probar la respuesta del widget</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_main_toggle">Alternar estado de DNS privado</string>
+    <string name="cd_refresh_status">Actualizar estado de red</string>
+    <string name="cd_copy_host">Copiar hostname del proveedor</string>
+    <string name="cd_edit_provider">Editar proveedor personalizado</string>
+    <string name="cd_delete_provider">Eliminar proveedor personalizado</string>
+    <string name="cd_test_provider">Probar latencia de este proveedor</string>
+</resources>
